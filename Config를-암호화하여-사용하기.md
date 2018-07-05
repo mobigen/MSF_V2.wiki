@@ -1,6 +1,6 @@
 # 암호화된 Config 다루기
 
-Config파일에 접속정보 및 계정정보가 노출되어 보안상의 이슈가 발생할 수 있기때문에 본 페이지를 만들게 되었습니다.
+Config파일에 접속정보 및 계정정보가 노출되어 보안상의 이슈가 발생할 수 있기 때문에 본 페이지를 만들게 되었습니다.
 
 모든 모듈들에 적용하기에는 시간이 오래걸려 필요할 때 마다 손쉽게 참고하실 수 있도록 간략한 정보와 사용방법만 기재하여 놓습니다.
 
@@ -13,7 +13,11 @@ https://bitbucket.org/nthmost/python-secureconfig 를 참고하였습니다.
 ## Overview
 해당 모듈은 AES-128-CBC 암호화 방법을 채택합니다.
 
-기본적을 ConfigParser 라이브러리에 상속된 모듈이며 ConfigParser와 다른 특징은 Key를 통해 암호화된 값을 Config에 등록할 수 있으며 해당 Key를 통해 복호화 하여 Config값을 가져올 수 있다는 점입니다.
+기본적을 ConfigParser 라이브러리의 서브클래스입니다.
+
+ConfigParser와 다른 특징은 Key를 통해 암호화된 값을 Config에 등록할 수 있으며 
+
+해당 Key를 통해 복호화 하여 Config값을 가져올 수 있다는 점입니다.
 
 ## How to use
 
